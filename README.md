@@ -14,3 +14,17 @@ modes. It does not impose a throughput threshold or request Results Reproduced.
 
 The Spec-K superproject is licensed under the Apache License 2.0. Git
 submodules and downloaded dependencies remain subject to their own licenses.
+
+
+## Citation
+
+```bibtex
+@inproceedings{ma2026spec,
+  title={Spec-K: Adaptive Resource Allocation via Speculative Preview for Efficient MoE Inference},
+  author={Ma, Zhi and Li, Shigang},
+  booktitle={SC26: International Conference for High Performance Computing, Networking, Storage and Analysis},
+  pages={1741--1756},
+  year={2026},
+  organization={IEEE Computer Society}
+}
+```
